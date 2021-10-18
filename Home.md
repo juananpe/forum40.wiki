@@ -42,4 +42,4 @@ frontend_1      |
 
 # Certificate error
 
-![certificate error](https://ibb.co/tbQVvGG)
+![certificate error](https://i.ibb.co/9qcQ1DD/certificate-error.png)
